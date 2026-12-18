@@ -5,6 +5,6 @@
     "candidates": [
         "https://hugh-sox-introduce-dentists.trycloudflare.com"
     ],
-    "checked": "2026-12-18T20:53:26.662Z",
+    "checked": "2026-12-18T23:59:33.066Z",
     "checkedBy": "liveness workflow (.github/workflows/liveness.yml)"
 }
