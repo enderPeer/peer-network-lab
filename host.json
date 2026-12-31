@@ -1,5 +1,10 @@
 {
-    "url":  "https://developers-projectors-fighting-movies.trycloudflare.com",
-    "updated":  "2026-12-31T11:43:35Z",
-    "note":  "Written by publish-site.ps1. urls is ordered, primary first; a second entry is a read-only mirror the app falls back to when the primary does not answer. An empty url means no shared host is published; the app then runs entirely in your browser."
+    "url": "https://developers-projectors-fighting-movies.trycloudflare.com",
+    "updated": "2026-12-31T11:43:35Z",
+    "note": "Written by publish-site.ps1. urls is ordered, primary first; a second entry is a read-only mirror the app falls back to when the primary does not answer. An empty url means no shared host is published; the app then runs entirely in your browser.",
+    "candidates": [
+        "https://developers-projectors-fighting-movies.trycloudflare.com"
+    ],
+    "checked": "2026-12-31T18:54:38.381Z",
+    "checkedBy": "liveness workflow (.github/workflows/liveness.yml)"
 }
